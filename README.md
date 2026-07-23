@@ -2,7 +2,7 @@
 > [!CAUTION]
 > Icefall is a major work-in-progress and subject to change.
 
-Icefall is a feature expansive, open-source game engine. The main goal is to make a beginner-friendly engine for people like you to make games, but feature-complete enough for studios (including us) to use.
+Icefall is a feature-rich, open-source game engine. The main goal is to make a beginner-friendly engine for beginners and experienced developers alike to make games.
 
 The engine is designed to be fast and intuitive, so you can focus on making games and not feeling like you're trying to control a rocketship.
 
@@ -10,7 +10,7 @@ The engine is designed to be fast and intuitive, so you can focus on making game
 
 ## FAQ
 ### No 3D? Is there plans for 3D?
-- Yes, there are plans for 3D. We're focusing on making 2D mature before trying to create a 3D engine as well.
+Yes, there are plans for 3D. We're focusing on making 2D mature before trying to create a 3D engine as well.
 
 ### What platforms does Icefall support?
 The editor supports Windows, macOS and Linux.
